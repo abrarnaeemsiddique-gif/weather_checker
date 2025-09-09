@@ -1,0 +1,103 @@
+/* ====== Page background + centering ====== */
+.auth-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+
+  /* Soft, modern gradient */
+  background: linear-gradient(135deg, #eef2ff 0%, #e0f2fe 50%, #fdf2f8 100%);
+}
+
+/* ====== Card ====== */
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 28px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 20px 40px rgba(2, 6, 23, 0.12);
+  backdrop-filter: blur(6px);
+}
+
+/* ====== Title ====== */
+.auth-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 16px 0;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+/* ====== Form ====== */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-row {
+  display: flex;
+  gap: 8px;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+  outline: none;
+  transition: box-shadow .15s ease, border-color .15s ease;
+}
+
+.auth-input:focus {
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(147, 197, 253, 0.4);
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 10px;
+  background: #2563eb;          /* indigo-600 */
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .02s ease, filter .15s ease;
+}
+
+.auth-btn:hover { filter: brightness(0.96); }
+.auth-btn:active { transform: translateY(1px); }
+
+.auth-ghost {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f3f4f6;          /* gray-100 */
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+}
+
+.auth-error {
+  margin-top: -4px;
+  color: #dc2626;               /* red-600 */
+  font-size: 14px;
+}
+
+/* Switch text */
+.auth-switch {
+  margin-top: 8px;
+  font-size: 14px;
+  text-align: center;
+}
+.auth-link {
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  padding: 0;
+}

@@ -1,0 +1,23 @@
+.App {
+  text-align: center;
+  padding: 2rem;
+}
+
+.weather-box,
+.forecast-box {
+  margin-top: 2rem;
+}
+
+.forecast-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.forecast-item {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  width: 150px;
+}
